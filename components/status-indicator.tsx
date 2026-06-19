@@ -29,7 +29,7 @@ export function StatusIndicator() {
       {connected && activeResource && (
         <>
           <div>
-            <span className="text-xs text-muted-foreground">Catatan: </span>
+            <span className="text-xs text-muted-foreground">Tank: </span>
             <span className="text-sm font-medium text-foreground">{recordCount}</span>
           </div>
 

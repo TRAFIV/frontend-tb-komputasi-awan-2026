@@ -186,6 +186,11 @@ export class ApiService {
           : response.data.data && Array.isArray(response.data.data)
             ? response.data.data
             : response.data.items || [],
+        total: response.data.total
+          || (response.data.data && typeof response.data.data === 'object' && 'length' in response.data.data
+            ? response.data.data.length
+            : 0)
+          || (Array.isArray(response.data) ? response.data.length : 0),
         responseTime: endTime - startTime,
         status: response.status,
       };

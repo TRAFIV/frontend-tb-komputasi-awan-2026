@@ -195,7 +195,11 @@ export function Dashboard() {
 
           {/* Main Content */}
           <main className="lg:col-span-3">
-            {!api.isConnected ? (
+            {!mounted ? (
+              <div className="bg-card border border-border rounded-lg p-12 flex justify-center items-center h-64">
+                <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+              </div>
+            ) : !api.isConnected ? (
               <div className="bg-card border border-border rounded-lg p-12 text-center hover:shadow-md transition-shadow">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
                   <svg className="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">

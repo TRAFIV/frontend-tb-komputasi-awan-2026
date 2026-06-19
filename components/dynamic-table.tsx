@@ -76,7 +76,7 @@ export function DynamicTable({
           </svg>
           <input
             type="text"
-            placeholder="Cari catatan..."
+            placeholder="Cari tank..."
             value={searchQuery}
             onChange={(e) => onSearch(e.target.value)}
             disabled={isLoading}
@@ -87,7 +87,7 @@ export function DynamicTable({
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
           </svg>
-          Catatan Baru
+          Tank Baru
         </Button>
       </div>
 
